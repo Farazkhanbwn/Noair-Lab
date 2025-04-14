@@ -23,11 +23,9 @@
 *.pem
 
 # local env files
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
-.env
 
 # vercel
 .vercel
@@ -53,7 +51,6 @@ yarn-error.log*
 
 # editor directories and files
 .idea
-.vscode
 *.suo
 *.ntvs*
 *.njsproj
@@ -61,3 +58,7 @@ yarn-error.log*
 *.sw?
 # Local Netlify folder
 .netlify
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
